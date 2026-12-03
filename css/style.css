@@ -749,3 +749,18 @@ body.light-theme .footer-links a {
         text-align: center;
     }
 }
+
+/* =========================
+   RESEARCH SECTION
+========================= */
+
+.research-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.research-container .project-card {
+    width: 100%;
+}
